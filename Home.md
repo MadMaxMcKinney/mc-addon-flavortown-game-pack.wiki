@@ -16,4 +16,4 @@ Teasers and such will be shared on the Discord server!
 
 Featuring 4 new magical staffs, this pack is designed to bring the control of the world and its elements to any player's hands. 
 
-[More details on the Control Update](https://github.com/MadMaxMcKinney/mc-addon-flavortown-game-pack/wiki/Control-Update)
+[View the Control Update](https://github.com/MadMaxMcKinney/mc-addon-flavortown-game-pack/wiki/Control-Update)
