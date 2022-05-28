@@ -12,7 +12,7 @@ Teasers and such will be shared on the Discord server!
 
 ### Control Update (Flavortown v1.0)
 
-![Flavortown v1 0 - Control Update Cover](https://user-images.githubusercontent.com/1159073/170787591-24df3946-97dc-4627-a191-c57ac0053dc6.png)
+![Flavortown v1 0 - Control Update Cover (1)](https://user-images.githubusercontent.com/1159073/170844455-b4e28f72-3f33-438b-b2a5-52cb60af7126.png)
 
 Featuring 4 new magical staffs, this pack is designed to bring the control of the world and its elements to any player's hands. 
 
